@@ -12,7 +12,7 @@ window.SITE_CONFIG = {
   whatsappNumber: '5491100000000',
   defaultWhatsappMessage:
     'Hola EvmWeb, vi tu web y quiero asesoramiento sobre desarrollo web y automatizaciones con n8n.',
-  email: 'gustavo.morales@live.com.ar',
+  email: 'contacto@evmweb.com.ar',
   formspreeEndpoint: ''
 };
 
