@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Automatizaciones con n8n e IA por Niveles | EvmWeb</title>
+  <meta name="description" content="Automatiza flujos de trabajo con n8n e Inteligencia Artificial: desde chatbots y Google Sheets hasta CRM, agenda de turnos, facturación y orquestación compleja de APIs.">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Automatizaciones con n8n e IA | EvmWeb">
+  <meta property="og:description" content="Escala tu negocio paso a paso con flujos de trabajo en n8n: nivel inicial, intermedio/avanzado y orquestación compleja con agentes IA.">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Ir al contenido principal</a>
+  <canvas id="ai-network-bg" aria-hidden="true"></canvas>
+
+  <!-- ================= HEADER GLOBAL ================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="EvmWeb - Ir al inicio">
+        <img class="brand-logo__image" src="assets/brand-evmweb.png" alt="EvmWeb">
+      </a>
+
+      <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="primary-navigation" aria-label="Abrir menú de navegación">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"></path>
+        </svg>
+      </button>
+
+      <nav id="primary-navigation" class="primary-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Inicio</a></li>
+          <li><a href="paginas-web.html" class="nav-link">Páginas Web</a></li>
+          <li><a href="automatizaciones.html" class="nav-link" aria-current="page">Automatizaciones n8n</a></li>
+          <li><a href="proyectos.html" class="nav-link">Proyectos / Demos</a></li>
+          <li><a href="contacto.html" class="nav-link">Contacto</a></li>
+        </ul>
+        <a href="#" class="btn btn--whatsapp btn--sm nav-cta" data-wa-message="Hola EvmWeb, quiero automatizar procesos de mi negocio con n8n e IA.">
+          Hablar por WhatsApp
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Ruta de navegación">
+          <a href="index.html">Inicio</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Automatizaciones n8n</span>
+        </nav>
+        <span class="section-eyebrow">Workflows &amp; Inteligencia Artificial</span>
+        <h1>El potencial de n8n: automatización progresiva para cualquier negocio</h1>
+        <p class="page-hero__lead">
+          No necesitas empezar con sistemas complejos. Con <strong>n8n</strong> puedes resolver hoy tus cuellos de botella más simples y escalar hacia una operación end-to-end con IA.
+        </p>
+      </div>
+    </section>
+
+    <!-- 3 Niveles de complejidad en n8n -->
+    <section id="niveles-n8n" class="section reveal" aria-labelledby="tiers-heading">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="section-eyebrow">Hoja de Ruta Escalonada</span>
+          <h2 id="tiers-heading">Tres niveles de automatización con n8n</h2>
+          <p class="section-lead">
+            Diseñamos flujos claros, documentados y confiables para que cada etapa genere retorno de inversión inmediato.
+          </p>
+        </div>
+
+        <div class="grid grid-3">
+          <!-- Nivel 1 -->
+          <article class="card tier-card">
+            <span class="tier-step text-cyan">Nivel 01 · Inicial / Simple</span>
+            <h3>Captación y Respuesta Rápida</h3>
+            <p>
+              Ideal para dar el primer paso y dejar de perder consultas por demoras en responder o planillas desordenadas.
+            </p>
+            <ul class="card__list">
+              <li>Chatbots simples de atención al cliente o captura de leads</li>
+              <li>Respuestas automáticas inmediatas por WhatsApp o email</li>
+              <li>Registro automático de cada consulta en Google Sheets</li>
+              <li>Alertas instantáneas al dueño o vendedor en Telegram/Slack/WhatsApp</li>
+            </ul>
+            <div style="margin-top: auto; padding-top: 1.5rem;">
+              <a
+                href="#"
+                class="btn btn--outline-cyan"
+                style="width: 100%;"
+                data-wa-message="Hola EvmWeb, me interesa implementar un flujo n8n Nivel Inicial (captura de leads / Google Sheets / alertas)."
+              >
+                Cotizar Nivel Inicial
+              </a>
+            </div>
+          </article>
+
+          <!-- Nivel 2 -->
+          <article class="card tier-card tier-card--intermediate">
+            <span class="tier-step" style="color: var(--accent-n8n);">Nivel 02 · Intermedio / Avanzado</span>
+            <h3>Integración Comercial y Operativa</h3>
+            <p>
+              Conecta las herramientas que tu equipo usa todos los días para que los datos fluyan sin copiar y pegar manualmente.
+            </p>
+            <ul class="card__list">
+              <li>Integración entre formularios web, CRM (HubSpot, Pipedrive, Notion) y WhatsApp/email</li>
+              <li>Agendas de turnos conectadas a Google Calendar con recordatorios</li>
+              <li>Automatización de presupuestos y emisión de facturación</li>
+              <li>Envío programado de reportes periódicos de ventas y métricas</li>
+            </ul>
+            <div style="margin-top: auto; padding-top: 1.5rem;">
+              <a
+                href="#"
+                class="btn btn--outline-cyan"
+                style="width: 100%;"
+                data-wa-message="Hola EvmWeb, quiero integrar mis herramientas con n8n Nivel Intermedio (CRM, turnos, WhatsApp o facturación)."
+              >
+                Cotizar Nivel Intermedio
+              </a>
+            </div>
+          </article>
+
+          <!-- Nivel 3 -->
+          <article class="card tier-card tier-card--complex">
+            <span class="tier-step text-indigo">Nivel 03 · Complejo / End-to-End</span>
+            <h3>Orquestación con IA y Multi-API</h3>
+            <p>
+              Arquitecturas robustas para empresas que necesitan automatizar procesos críticos completos con lógica condicional e Inteligencia Artificial.
+            </p>
+            <ul class="card__list">
+              <li>Orquestación de múltiples APIs externas y bases de datos propias</li>
+              <li>Agentes y flujos con IA (OpenAI, Gemini, RAG con tus documentos)</li>
+              <li>Validaciones condicionales complejas y bifurcación de reglas</li>
+              <li>Manejo de errores, reintentos y procesos end-to-end sin errores humanos</li>
+            </ul>
+            <div style="margin-top: auto; padding-top: 1.5rem;">
+              <a
+                href="#"
+                class="btn btn--primary"
+                style="width: 100%;"
+                data-wa-message="Hola EvmWeb, busco una arquitectura n8n Nivel Complejo con agentes IA y múltiples APIs."
+              >
+                Diseñar Arquitectura Compleja
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección especial Agentes IA + n8n -->
+    <section id="ia-agentes" class="section reveal" aria-labelledby="ai-heading">
+      <div class="container">
+        <div class="local-seo-box">
+          <div>
+            <span class="badge badge--ia" style="margin-bottom: 0.75rem;">IA Aplicada a Procesos Reales</span>
+            <h2 id="ai-heading">De herramientas aisladas a flujos inteligentes con cero fricción</h2>
+            <p>
+              Combinar <strong>n8n con modelos de Inteligencia Artificial</strong> permite que un flujo no solo mueva datos de un lado a otro, sino que interprete mensajes de clientes, extraiga datos de comprobantes o PDFs, clasifique prioridades y ejecute acciones verificadas en tus sistemas.
+            </p>
+            <ul class="card__list" style="margin-bottom: 1.5rem;">
+              <li>Ahorro comprobable de horas semanales en tareas repetitivas</li>
+              <li>Eliminación de errores de tipeo y olvidos en seguimiento</li>
+              <li>Control total sobre tus datos e infraestructura (self-hosted o cloud)</li>
+            </ul>
+            <a href="proyectos.html" class="btn btn--secondary">Ver Flujos de Ejemplo</a>
+          </div>
+
+          <div class="nap-card">
+            <h3 style="font-size: 1rem; margin-bottom: 1rem;">¿Qué podemos conectar hoy?</h3>
+            <div class="nap-row">
+              <span class="text-muted">Entrada</span>
+              <strong>Webhooks · Formularios · WhatsApp</strong>
+            </div>
+            <div class="nap-row">
+              <span class="text-muted">Cerebro IA</span>
+              <strong>Agentes · Clasificación · Resúmenes</strong>
+            </div>
+            <div class="nap-row">
+              <span class="text-muted">Gestión</span>
+              <strong>Sheets · Notion · HubSpot · ERP</strong>
+            </div>
+            <div class="nap-row">
+              <span class="text-muted">Salida</span>
+              <strong class="text-cyan">Turnos · Facturas · Reportes</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="container">
+        <div class="cta-banner">
+          <h2>¿Qué tarea repetitiva te gustaría eliminar esta semana?</h2>
+          <p class="section-lead" style="max-width: 36rem; margin-inline: auto;">
+            Cuéntanos tu flujo actual paso a paso y te mostramos cómo automatizarlo con n8n.
+          </p>
+          <div class="cta-banner__actions">
+            <a href="contacto.html" class="btn btn--primary btn--lg">Contar mi Caso</a>
+            <a href="#" class="btn btn--whatsapp btn--lg" data-wa-message="Hola EvmWeb, tengo una tarea repetitiva que quiero automatizar con n8n.">
+              Consultar por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER GLOBAL ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo" style="margin-bottom: 1rem;">
+            <img class="brand-logo__image" src="assets/brand-evmweb.png" alt="EvmWeb">
+          </a>
+          <p class="text-muted" style="font-size: 0.9rem;">
+            Desarrollo web multipágina estático y automatización inteligente con IA y n8n.
+          </p>
+          <div class="social-links" aria-label="Redes sociales">
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub de EvmWeb">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .5Z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn de EvmWeb">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram de EvmWeb">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1"></circle></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Navegación</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="paginas-web.html">Páginas Web Estáticas</a></li>
+            <li><a href="automatizaciones.html">Automatizaciones n8n</a></li>
+            <li><a href="proyectos.html">Proyectos / Demos</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Especialidades</h3>
+          <ul class="footer-links">
+            <li><a href="paginas-web.html#tipos-web">Landing &amp; Corporativas</a></li>
+            <li><a href="paginas-web.html#seo-local">Posicionamiento Google Maps</a></li>
+            <li><a href="automatizaciones.html#niveles-n8n">Flujos n8n por Niveles</a></li>
+            <li><a href="automatizaciones.html#ia-agentes">Agentes con IA</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Contacto Directo</h3>
+          <ul class="footer-links">
+            <li><a href="mailto:gustavo.morales@live.com.ar">gustavo.morales@live.com.ar</a></li>
+            <li><a href="#" data-wa-message="Hola EvmWeb, quiero consultar sobre automatizaciones con n8n.">WhatsApp Directo</a></li>
+            <li><a href="contacto.html">Formulario de Presupuesto</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> EvmWeb. Todos los derechos reservados.</p>
+        <p>Sitio estático ultrarrápido · Optimizado para GitHub Pages</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" class="wa-float" data-wa-message="Hola EvmWeb, vi tu sección de Automatizaciones n8n y quiero hacer una consulta." aria-label="Chatear por WhatsApp con EvmWeb">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.08c-.24.68-1.42 1.3-1.97 1.38-.52.08-1.18.11-1.91-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5.01-4.37-5.16-4.57-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.05-2.52.28-.3.6-.38.8-.38h.58c.19 0 .44-.07.69.53.25.61.85 2.09.93 2.24.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.31.31-.13.61.18.3.79 1.31 1.7 2.12 1.17 1.04 2.16 1.36 2.46 1.51.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.28.1 1.76.83 2.06.98.3.15.5.23.58.35.07.13.07.73-.17 1.41Z"/></svg>
+    <span class="wa-float__label">WhatsApp</span>
+  </a>
+
+  <script src="js/bg-network.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#070c1a"/>
+  <!-- Subtle grid -->
+  <path d="M0 80H640M0 160H640M0 240H640M0 320H640M128 0V400M256 0V400M384 0V400M512 0V400" stroke="#1e293b" stroke-opacity="0.35"/>
+  <!-- Connecting flow paths -->
+  <path d="M150 200 C200 200, 200 200, 244 200" stroke="#22d3ee" stroke-width="3"/>
+  <path d="M376 200 C410 200, 415 118, 456 118" stroke="#fb7185" stroke-width="3"/>
+  <path d="M376 200 C410 200, 415 282, 456 282" stroke="#34d399" stroke-width="3"/>
+  <!-- Data pulse dots -->
+  <circle cx="196" cy="200" r="5" fill="#22d3ee"/>
+  <circle cx="418" cy="148" r="5" fill="#fb7185"/>
+  <circle cx="418" cy="252" r="5" fill="#34d399"/>
+  <!-- Node 1: Webhook -->
+  <rect x="34" y="156" width="118" height="88" rx="12" fill="#0f172a" stroke="#22d3ee" stroke-width="2"/>
+  <text x="50" y="188" fill="#22d3ee" font-family="monospace" font-size="11" font-weight="bold">TRIGGER</text>
+  <text x="50" y="210" fill="#f8fafc" font-family="sans-serif" font-size="13" font-weight="bold">Web / WhatsApp</text>
+  <text x="50" y="228" fill="#94a3b8" font-family="monospace" font-size="10">Lead entrante</text>
+  <!-- Node 2: n8n Qualifier -->
+  <rect x="244" y="148" width="134" height="104" rx="12" fill="#0f172a" stroke="#fb7185" stroke-width="2"/>
+  <text x="260" y="180" fill="#fb7185" font-family="monospace" font-size="11" font-weight="bold">n8n FILTER</text>
+  <text x="260" y="204" fill="#f8fafc" font-family="sans-serif" font-size="13" font-weight="bold">Calificador</text>
+  <text x="260" y="224" fill="#cbd5e1" font-family="sans-serif" font-size="11">Score + Etiqueta</text>
+  <text x="260" y="240" fill="#94a3b8" font-family="monospace" font-size="10">&lt; 150ms</text>
+  <!-- Node 3: CRM / Sheets -->
+  <rect x="456" y="74" width="150" height="88" rx="12" fill="#0f172a" stroke="#818cf8" stroke-width="2"/>
+  <text x="472" y="106" fill="#818cf8" font-family="monospace" font-size="11" font-weight="bold">GOOGLE SHEETS</text>
+  <text x="472" y="128" fill="#f8fafc" font-family="sans-serif" font-size="13" font-weight="bold">Registro CRM</text>
+  <text x="472" y="146" fill="#94a3b8" font-family="monospace" font-size="10">Sin duplicados</text>
+  <!-- Node 4: Alert -->
+  <rect x="456" y="238" width="150" height="88" rx="12" fill="#0f172a" stroke="#34d399" stroke-width="2"/>
+  <text x="472" y="270" fill="#34d399" font-family="monospace" font-size="11" font-weight="bold">ALERTA</text>
+  <text x="472" y="292" fill="#f8fafc" font-family="sans-serif" font-size="13" font-weight="bold">Aviso al Asesor</text>
+  <text x="472" y="310" fill="#94a3b8" font-family="monospace" font-size="10">Respuesta 24/7</text>
+  <!-- Footer tag -->
+  <rect x="34" y="24" width="240" height="28" rx="14" fill="#111c36" stroke="#334155"/>
+  <text x="50" y="42" fill="#cbd5e1" font-family="monospace" font-size="11">Workflow: Lead_Capture_v2.json</text>
+</svg>

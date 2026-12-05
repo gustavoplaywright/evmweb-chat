@@ -1,0 +1,274 @@
+/* ==========================================================================
+   PAGE-SPECIFIC SECTIONS: HERO, DIAGRAMAS DE FLUJO, NIVELES n8n, SEO LOCAL
+   ========================================================================== */
+
+/* Hero principal */
+.hero {
+  padding-block: var(--space-12) var(--space-10);
+}
+
+@media (min-width: 960px) {
+  .hero {
+    padding-block: var(--space-16) var(--space-16);
+  }
+}
+
+.hero-grid {
+  display: grid;
+  gap: var(--space-10);
+  align-items: center;
+}
+
+@media (min-width: 960px) {
+  .hero-grid {
+    grid-template-columns: 1.15fr 0.85fr;
+  }
+}
+
+.hero__title {
+  margin-bottom: var(--space-5);
+}
+
+.hero__subtitle {
+  font-size: var(--text-lg);
+  color: var(--text-secondary);
+  max-width: 38rem;
+  margin-bottom: var(--space-6);
+}
+
+.hero__actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-bottom: var(--space-8);
+}
+
+@media (min-width: 480px) {
+  .hero__actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}
+
+.hero__metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-4);
+  padding-top: var(--space-6);
+  border-top: 1px solid var(--border-subtle);
+}
+
+.metric-value {
+  display: block;
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.metric-label {
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+/* Panel visual de arquitectura en el Hero */
+.hero-panel {
+  padding: var(--space-6);
+  background: var(--gradient-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-md);
+}
+
+.hero-panel__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-5);
+  padding-bottom: var(--space-3);
+  border-bottom: 1px solid var(--border-subtle);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+.status-dot {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--accent-success);
+}
+
+.status-dot::before {
+  content: "";
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: var(--accent-success);
+  box-shadow: 0 0 10px var(--accent-success);
+}
+
+.workflow-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.workflow-node {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  background: rgba(6, 9, 19, 0.78);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+}
+
+.workflow-node__info {
+  display: flex;
+  flex-direction: column;
+}
+
+.workflow-node__title {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.workflow-node__meta {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+.workflow-connector {
+  align-self: center;
+  width: 2px;
+  height: 1rem;
+  background: linear-gradient(180deg, var(--accent-cyan), var(--accent-indigo));
+  opacity: 0.7;
+}
+
+/* Cabecera de páginas internas */
+.page-hero {
+  padding-block: var(--space-10) var(--space-8);
+  border-bottom: 1px solid var(--border-subtle);
+  background: linear-gradient(180deg, rgba(11, 17, 33, 0.55) 0%, transparent 100%);
+}
+
+.page-hero__lead {
+  max-width: 44rem;
+  font-size: var(--text-lg);
+}
+
+/* Sección SEO Local y Google Maps */
+.local-seo-box {
+  display: grid;
+  gap: var(--space-8);
+  padding: var(--space-6);
+  background: var(--bg-surface-strong);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xl);
+}
+
+@media (min-width: 768px) {
+  .local-seo-box {
+    padding: var(--space-8);
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+  }
+}
+
+.nap-card {
+  padding: var(--space-5);
+  background: rgba(6, 9, 19, 0.85);
+  border: 1px solid var(--border-accent);
+  border-radius: var(--radius-lg);
+}
+
+.nap-row {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding-block: var(--space-2);
+  border-bottom: 1px dashed rgba(148, 163, 184, 0.2);
+  font-size: var(--text-sm);
+}
+
+.nap-row:last-child {
+  border-bottom: none;
+}
+
+/* Niveles de automatización n8n */
+.tier-card {
+  position: relative;
+  border-top: 3px solid var(--accent-cyan);
+}
+
+.tier-card--intermediate {
+  border-top-color: var(--accent-n8n);
+}
+
+.tier-card--complex {
+  border-top-color: var(--accent-indigo);
+}
+
+.tier-step {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: var(--space-2);
+}
+
+/* Filtros de proyectos */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-bottom: var(--space-8);
+}
+
+.filter-btn {
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border-subtle);
+  background: rgba(15, 23, 42, 0.78);
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  transition: all var(--transition-fast);
+}
+
+.filter-btn:hover {
+  border-color: var(--border-accent);
+  color: var(--text-primary);
+}
+
+.filter-btn.is-active {
+  background: rgba(34, 211, 238, 0.16);
+  border-color: var(--accent-cyan);
+  color: var(--accent-cyan);
+  font-weight: 600;
+}
+
+/* Layout página de Contacto */
+.contact-layout {
+  display: grid;
+  gap: var(--space-8);
+}
+
+@media (min-width: 960px) {
+  .contact-layout {
+    grid-template-columns: 1.25fr 0.75fr;
+    align-items: start;
+  }
+}
+
+.contact-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
