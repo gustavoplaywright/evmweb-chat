@@ -13,7 +13,7 @@ window.SITE_CONFIG = {
   defaultWhatsappMessage:
     'Hola EvmWeb, vi tu web y quiero asesoramiento sobre desarrollo web y automatizaciones con n8n.',
   email: 'contacto@evmweb.com.ar',
-  formspreeEndpoint: ''
+  formspreeEndpoint: 'https://formspree.io/f/xyejywpv'
 };
 
 /**
