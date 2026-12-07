@@ -26,6 +26,27 @@
   <link rel="stylesheet" href="css/components.css">
   <link rel="stylesheet" href="css/pages.css">
 </head>
+<link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
+<script type="module">
+  import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+
+  createChat({
+    webhookUrl: 'http://localhost:5678/webhook/evmweb-chat-0001/chat',
+    mode: 'window',
+    showWelcomeScreen: false,
+    defaultLanguage: 'en',
+    initialMessages: ['¡Hola! Soy el asistente virtual de EVM Web. ¿En qué te puedo ayudar?'],
+    i18n: {
+      en: {
+        title: 'EVM Web',
+        subtitle: 'Asistente virtual',
+        footer: '',
+        getStarted: 'Nueva conversación',
+        inputPlaceholder: 'Escribí tu consulta...',
+      },
+    },
+  });
+</script>
 <body>
   <a href="#main-content" class="skip-link">Ir al contenido principal</a>
 
